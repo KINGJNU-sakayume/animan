@@ -2,7 +2,7 @@
   "id": "71ae39d8-9c66-4d30-a52d-8732f9c9936b",
   "title": "진격의 거인 (進撃の巨人)",
   "description": "거인이 지배하는 세계에서 거대한 삼중 성벽 안에 살아가던 인류. 초대형 거인이 성벽을 무너뜨린 날, 엘런 예거는 어머니를 잃고 거인을 모조리 몰아내겠다고 맹세한다. 이사야마 하지메의 다크 판타지 액션",
-  "cover_url": "",
+  "cover_url": "https://image.tmdb.org/t/p/original/aok7IhrbA83josNz9Dqh8tNA0Ao.jpg",
   "banner_url": "",
   "accent_color": "#8a6d3b",
   "youtube_bgm_id": "",
@@ -887,241 +887,241 @@
       "volume_number": 1,
       "start_chapter": 1,
       "end_chapter": 4,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/30920/27/cover500/k522831194_1.jpg"
     },
     {
       "id": "eb187e7f-7741-4cc0-a179-04fcad9515fc",
       "volume_number": 2,
       "start_chapter": 5,
       "end_chapter": 9,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31706/40/cover500/k192833790_1.jpg"
     },
     {
       "id": "687a2afa-ec44-4814-9460-57354abef77d",
       "volume_number": 3,
       "start_chapter": 10,
       "end_chapter": 13,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31248/9/cover500/k112832264_1.jpg"
     },
     {
       "id": "ea261019-ce33-485c-8b43-3d037025c610",
       "volume_number": 4,
       "start_chapter": 14,
       "end_chapter": 18,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/29911/73/cover500/k572838337_1.jpg"
     },
     {
       "id": "8d6ba53f-b776-4802-a790-ea3b0b24038b",
       "volume_number": 5,
       "start_chapter": 19,
       "end_chapter": 22,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/33226/80/cover500/k612937056_1.jpg"
     },
     {
       "id": "b252900a-b8e4-4ec2-b5f5-f1aa0004aa79",
       "volume_number": 6,
       "start_chapter": 23,
       "end_chapter": 26,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/30191/87/cover500/k002839094_1.jpg"
     },
     {
       "id": "b890f671-55be-4d50-8152-f5552753510d",
       "volume_number": 7,
       "start_chapter": 27,
       "end_chapter": 30,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31460/58/cover500/k952832429_1.jpg"
     },
     {
       "id": "1079cc65-3c66-4cc0-a66e-3947d780f7ed",
       "volume_number": 8,
       "start_chapter": 31,
       "end_chapter": 34,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/30655/36/cover500/k482830832_1.jpg"
     },
     {
       "id": "fe9c6f7f-2044-4012-80eb-c6b76707e5c0",
       "volume_number": 9,
       "start_chapter": 35,
       "end_chapter": 38,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/32651/37/cover500/k312936761_1.jpg"
     },
     {
       "id": "8c7e8b2a-03d2-4b51-9d6c-819401fbc9ee",
       "volume_number": 10,
       "start_chapter": 39,
       "end_chapter": 42,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/32988/94/cover500/k042936659_1.jpg"
     },
     {
       "id": "22bc7429-bd15-4368-9338-a49bb762f787",
       "volume_number": 11,
       "start_chapter": 43,
       "end_chapter": 46,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/33107/35/cover500/k092937828_1.jpg"
     },
     {
       "id": "b3181e25-cd39-4dfe-aaa0-c2c827d1bebd",
       "volume_number": 12,
       "start_chapter": 47,
       "end_chapter": 50,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/32990/48/cover500/k492936652_1.jpg"
     },
     {
       "id": "5a52ed31-7224-466d-8e13-a7d07caba2a8",
       "volume_number": 13,
       "start_chapter": 51,
       "end_chapter": 54,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31356/27/cover500/k462832098_1.jpg"
     },
     {
       "id": "6461fc37-7c23-4d16-87ac-1e79ea62effc",
       "volume_number": 14,
       "start_chapter": 55,
       "end_chapter": 58,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31639/65/cover500/k682833379_1.jpg"
     },
     {
       "id": "80dbefd6-f540-4838-a4d9-90d165f1d18f",
       "volume_number": 15,
       "start_chapter": 59,
       "end_chapter": 62,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31639/59/cover500/k462833379_1.jpg"
     },
     {
       "id": "f60258b3-a24a-47c0-933f-926f85e8e45a",
       "volume_number": 16,
       "start_chapter": 63,
       "end_chapter": 66,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/32132/19/cover500/k692834303_1.jpg"
     },
     {
       "id": "d70354f7-0c97-4a53-af81-1562ac2f6399",
       "volume_number": 17,
       "start_chapter": 67,
       "end_chapter": 70,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/33226/81/cover500/k742937056_1.jpg"
     },
     {
       "id": "5cbb0244-bd52-4646-8eeb-15544e49d5b0",
       "volume_number": 18,
       "start_chapter": 71,
       "end_chapter": 74,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31865/57/cover500/k962833427_1.jpg"
     },
     {
       "id": "8e40ed27-22da-44a2-a5ec-94b9ebc3a600",
       "volume_number": 19,
       "start_chapter": 75,
       "end_chapter": 78,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31797/2/cover500/k392833212_1.jpg"
     },
     {
       "id": "bcd3d6d6-7d4f-4d6e-914b-5f9156a63b94",
       "volume_number": 20,
       "start_chapter": 79,
       "end_chapter": 82,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31136/12/cover500/k822831947_1.jpg"
     },
     {
       "id": "5509155c-4cc2-4c97-8ed3-bbd6c416f1a7",
       "volume_number": 21,
       "start_chapter": 83,
       "end_chapter": 86,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/32651/38/cover500/k332936761_1.jpg"
     },
     {
       "id": "4317a2d0-fc13-40a8-9e45-d3be9f225d6d",
       "volume_number": 22,
       "start_chapter": 87,
       "end_chapter": 90,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31892/4/cover500/k462833636_1.jpg"
     },
     {
       "id": "c33d934a-aa7f-4c9a-a61e-0a433e4fb8be",
       "volume_number": 23,
       "start_chapter": 91,
       "end_chapter": 94,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/32614/14/cover500/k122935956_1.jpg"
     },
     {
       "id": "297dde15-79d7-4267-b503-f4169fe1bffa",
       "volume_number": 24,
       "start_chapter": 95,
       "end_chapter": 98,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/33226/81/cover500/k802937056_1.jpg"
     },
     {
       "id": "3c0c1ada-0f5c-45ac-90e5-f6ef496d2bbb",
       "volume_number": 25,
       "start_chapter": 99,
       "end_chapter": 102,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31337/9/cover500/k662832893_1.jpg"
     },
     {
       "id": "1a8c9a6b-dcfa-415c-9ea7-6ceb312f4701",
       "volume_number": 26,
       "start_chapter": 103,
       "end_chapter": 106,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31635/30/cover500/k772833970_1.jpg"
     },
     {
       "id": "873d4bba-034c-47c9-9bf7-7f7051741541",
       "volume_number": 27,
       "start_chapter": 107,
       "end_chapter": 110,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31639/57/cover500/k362833379_1.jpg"
     },
     {
       "id": "22a81456-5048-4a5e-8bde-dd34034df6a7",
       "volume_number": 28,
       "start_chapter": 111,
       "end_chapter": 114,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/32614/17/cover500/k032935058_1.jpg"
     },
     {
       "id": "7aab6856-6565-4319-bd7a-4d03a899e088",
       "volume_number": 29,
       "start_chapter": 115,
       "end_chapter": 118,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/32614/30/cover500/k422935054_1.jpg"
     },
     {
       "id": "48ba3fef-20fe-48fb-838e-9c993ce6bc22",
       "volume_number": 30,
       "start_chapter": 119,
       "end_chapter": 122,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/31421/95/cover500/k632832117_1.jpg"
     },
     {
       "id": "20530ea0-c244-4363-9858-0ad2277ae62d",
       "volume_number": 31,
       "start_chapter": 123,
       "end_chapter": 126,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/29786/39/cover500/k152838601_1.jpg"
     },
     {
       "id": "39f4f5f7-bd2c-4bf3-a745-336ccf2a31d1",
       "volume_number": 32,
       "start_chapter": 127,
       "end_chapter": 130,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/30517/82/cover500/k762830491_1.jpg"
     },
     {
       "id": "9cda4843-9ee0-4c64-8b61-b3441927bb85",
       "volume_number": 33,
       "start_chapter": 131,
       "end_chapter": 134,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/29992/63/cover500/k702838152_1.jpg"
     },
     {
       "id": "dc4c41a8-4d03-48e8-8294-767f02f343d6",
       "volume_number": 34,
       "start_chapter": 135,
       "end_chapter": 139,
-      "cover_url": null
+      "cover_url": "https://image.aladin.co.kr/product/29411/52/cover500/k862837223_1.jpg"
     }
   ],
   "tmdb_id": 1429,
   "tmdb_media_type": "tv",
-  "tmdb_poster_path": null
+  "tmdb_poster_path": "/kTYFXRdvo7GZWULKjeD4YZ929NC.jpg"
 }

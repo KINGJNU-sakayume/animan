@@ -1,0 +1,577 @@
+{
+  "id": "ab86cf10-7745-4360-8d4f-247c39a5fb12",
+  "title": "새벽의 연화 (暁のヨナ)",
+  "description": "고화 왕국의 왕녀 연화는 열여섯 번째 생일, 믿었던 사촌 수원에게 아버지를 잃고 쫓기는 몸이 된다. 호위무사 학과 함께 궁을 벗어난 그녀는 전설 속 사룡의 후예들을 찾아 나서며, 무너진 나라와 마주할 힘을 얻어 간다. 쿠사나기 미즈호의 판타지 로맨스",
+  "cover_url": "",
+  "banner_url": "",
+  "accent_color": "#d1334a",
+  "youtube_bgm_id": "",
+  "created_at": "2026-12-18T08:34:38.076752+00:00",
+  "seasons": [
+    {
+      "id": "c847f656-ee89-4b74-82d1-8e9e421be888",
+      "name": "SEASON 1",
+      "start_chapter": 1,
+      "end_chapter": 47
+    }
+  ],
+  "episodes": [
+    {
+      "id": "557ebac5-6fdf-4d84-a0ba-655236266201",
+      "episode_number": "1",
+      "title": "왕녀 연화",
+      "start_chapter": 1,
+      "end_chapter": 1,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "3ac7080c-a174-404c-8630-2121e2e0dd72",
+      "episode_number": "2",
+      "title": "끊어진 인연",
+      "start_chapter": 2,
+      "end_chapter": 2,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "ca89c8e8-274b-445d-b1f1-e2ef600f752f",
+      "episode_number": "3",
+      "title": "머나먼 하늘",
+      "start_chapter": 3,
+      "end_chapter": 5,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "3765f7ec-1e46-479b-83f1-69b3c0fa7323",
+      "episode_number": "4",
+      "title": "바람의 부족",
+      "start_chapter": 6,
+      "end_chapter": 7,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "3996acc1-9376-4a4b-a933-57d9ed9b1033",
+      "episode_number": "5",
+      "title": "포효",
+      "start_chapter": 8,
+      "end_chapter": 9,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "053abd6b-0c49-4cdf-8a44-f2993c36b59d",
+      "episode_number": "6",
+      "title": "붉은 머리카락",
+      "start_chapter": 10,
+      "end_chapter": 11,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "c5b6c8b6-c605-4f47-8b56-5f5e3a760970",
+      "episode_number": "7",
+      "title": "천명",
+      "start_chapter": 12,
+      "end_chapter": 13,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "88d23b98-e240-4fa2-ada1-cf0d59bd1aec",
+      "episode_number": "8",
+      "title": "선택한 문",
+      "start_chapter": 13,
+      "end_chapter": 14,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "87f4f230-cd85-468e-8afe-c4d43b55fe26",
+      "episode_number": "9",
+      "title": "흔들리는 각오",
+      "start_chapter": 15,
+      "end_chapter": 16,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "035b209e-48b2-41d6-8155-92ef41a1cbef",
+      "episode_number": "10",
+      "title": "대망",
+      "start_chapter": 16,
+      "end_chapter": 17,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "0a5fa798-0c6d-40c7-addb-87291764f73a",
+      "episode_number": "11",
+      "title": "용의 발톱",
+      "start_chapter": 18,
+      "end_chapter": 19,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "3665e365-3a87-4eda-86ae-9884a4f56520",
+      "episode_number": "12",
+      "title": "目隠しの龍",
+      "start_chapter": 20,
+      "end_chapter": 21,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "43be8722-c9dc-4a3c-9e4f-4522bf9e2d52",
+      "episode_number": "13",
+      "title": "反響する恐怖",
+      "start_chapter": 22,
+      "end_chapter": 23,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "9c516c35-1aad-4595-83e7-aa9ef2b8dcd9",
+      "episode_number": "14",
+      "title": "光",
+      "start_chapter": 24,
+      "end_chapter": 25,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "6a348e03-9e3f-469e-b733-fd610bdfc1b0",
+      "episode_number": "15",
+      "title": "新たな地へ",
+      "start_chapter": 26,
+      "end_chapter": 26,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "650c8ae5-978b-43e2-8efc-913e4707da8c",
+      "episode_number": "16",
+      "title": "戦ごっこ",
+      "start_chapter": 26,
+      "end_chapter": 27,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "a7cbe0fc-6a7f-4d97-871d-3edb144e147a",
+      "episode_number": "17",
+      "title": "阿波の海賊",
+      "start_chapter": 27,
+      "end_chapter": 28,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "e1b1dd56-16c0-4680-b622-37447119925b",
+      "episode_number": "18",
+      "title": "縁",
+      "start_chapter": 29,
+      "end_chapter": 29,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "2721c9a6-4fc8-4669-a9c5-b3e45fe806f7",
+      "episode_number": "19",
+      "title": "千樹草の試し",
+      "start_chapter": 30,
+      "end_chapter": 31,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "c1df3f5b-a84b-420c-b284-38c00f1d6731",
+      "episode_number": "20",
+      "title": "勇気の連鎖",
+      "start_chapter": 32,
+      "end_chapter": 34,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "ea5d0c1e-16c8-41f5-bdbb-7d5334e98849",
+      "episode_number": "21",
+      "title": "火花",
+      "start_chapter": 35,
+      "end_chapter": 36,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "23f7a051-6d71-4cea-b2cf-7cbb52f4c3a6",
+      "episode_number": "22",
+      "title": "歴史は夜作られる",
+      "start_chapter": 37,
+      "end_chapter": 38,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "ed248dcf-d9b6-4d4e-adca-8a44a529aaf9",
+      "episode_number": "23",
+      "title": "맹세의 아침",
+      "start_chapter": 39,
+      "end_chapter": 41,
+      "cover_url": null,
+      "duration": 24
+    },
+    {
+      "id": "f52e2f41-354b-417c-a0d0-26a121ce79fb",
+      "episode_number": "24",
+      "title": "이제부터",
+      "start_chapter": 42,
+      "end_chapter": 47,
+      "cover_url": null,
+      "duration": 24
+    }
+  ],
+  "volumes": [
+    {
+      "id": "8f942687-3475-4af4-8bee-76a243229222",
+      "volume_number": 1,
+      "start_chapter": 1,
+      "end_chapter": 5,
+      "cover_url": null
+    },
+    {
+      "id": "348b54ed-3fa1-480b-b1a8-10af9a44922e",
+      "volume_number": 2,
+      "start_chapter": 6,
+      "end_chapter": 11,
+      "cover_url": null
+    },
+    {
+      "id": "e3f8eeb4-c71f-4a6b-ac98-81feab764104",
+      "volume_number": 3,
+      "start_chapter": 12,
+      "end_chapter": 17,
+      "cover_url": null
+    },
+    {
+      "id": "42f5e0cc-0e85-4401-994e-8c8ff7ca9e86",
+      "volume_number": 4,
+      "start_chapter": 18,
+      "end_chapter": 23,
+      "cover_url": null
+    },
+    {
+      "id": "7472aae6-581f-4f02-8939-f46eb3323f9c",
+      "volume_number": 5,
+      "start_chapter": 24,
+      "end_chapter": 29,
+      "cover_url": null
+    },
+    {
+      "id": "76351b0d-ef6d-4992-b634-b1ad8df2d797",
+      "volume_number": 6,
+      "start_chapter": 30,
+      "end_chapter": 35,
+      "cover_url": null
+    },
+    {
+      "id": "129c9833-a918-42f1-830b-519c05148764",
+      "volume_number": 7,
+      "start_chapter": 36,
+      "end_chapter": 41,
+      "cover_url": null
+    },
+    {
+      "id": "ed93d421-0095-4844-b6b6-81f64abc1fdf",
+      "volume_number": 8,
+      "start_chapter": 42,
+      "end_chapter": 47,
+      "cover_url": null
+    },
+    {
+      "id": "ce5f2c45-e1ed-4fdc-bc23-3b3666ad2cf4",
+      "volume_number": 9,
+      "start_chapter": 48,
+      "end_chapter": 53,
+      "cover_url": null
+    },
+    {
+      "id": "ac8304a0-bc2d-4600-b180-89b1d7e2f2fe",
+      "volume_number": 10,
+      "start_chapter": 54,
+      "end_chapter": 59,
+      "cover_url": null
+    },
+    {
+      "id": "6606d1f9-4a17-41cb-afbe-ca80c5db0816",
+      "volume_number": 11,
+      "start_chapter": 60,
+      "end_chapter": 65,
+      "cover_url": null
+    },
+    {
+      "id": "b36f6436-ed70-4e95-8f6c-1bd26ca265fa",
+      "volume_number": 12,
+      "start_chapter": 66,
+      "end_chapter": 70,
+      "cover_url": null
+    },
+    {
+      "id": "7c169438-e875-4406-962f-10074a13b287",
+      "volume_number": 13,
+      "start_chapter": 71,
+      "end_chapter": 76,
+      "cover_url": null
+    },
+    {
+      "id": "90481c2f-07d2-4d2e-825a-e41576fe5cb1",
+      "volume_number": 14,
+      "start_chapter": 77,
+      "end_chapter": 82,
+      "cover_url": null
+    },
+    {
+      "id": "37822328-4869-4831-add6-2ec6b145a90f",
+      "volume_number": 15,
+      "start_chapter": 83,
+      "end_chapter": 88,
+      "cover_url": null
+    },
+    {
+      "id": "5c6e3e62-d627-4b52-a9a8-01a448b45423",
+      "volume_number": 16,
+      "start_chapter": 89,
+      "end_chapter": 94,
+      "cover_url": null
+    },
+    {
+      "id": "b8cd04bd-5378-4b0d-a955-b830e2325e7d",
+      "volume_number": 17,
+      "start_chapter": 95,
+      "end_chapter": 99,
+      "cover_url": null
+    },
+    {
+      "id": "4e3b5cce-6342-455d-bff0-f3f535c29ac2",
+      "volume_number": 18,
+      "start_chapter": 100,
+      "end_chapter": 105,
+      "cover_url": null
+    },
+    {
+      "id": "6d1eaebd-7a91-4772-af0b-cbef4b982f3c",
+      "volume_number": 19,
+      "start_chapter": 106,
+      "end_chapter": 111,
+      "cover_url": null
+    },
+    {
+      "id": "f9154ebf-b94f-4702-9f70-a753fcbf86f2",
+      "volume_number": 20,
+      "start_chapter": 112,
+      "end_chapter": 117,
+      "cover_url": null
+    },
+    {
+      "id": "b52c0ed9-98b9-4b04-8408-f84617213904",
+      "volume_number": 21,
+      "start_chapter": 118,
+      "end_chapter": 123,
+      "cover_url": null
+    },
+    {
+      "id": "26824d6c-c8ce-44f8-8abe-54f2fa66c443",
+      "volume_number": 22,
+      "start_chapter": 124,
+      "end_chapter": 129,
+      "cover_url": null
+    },
+    {
+      "id": "f421d1b8-d213-4039-bb70-dd07c8a1ac69",
+      "volume_number": 23,
+      "start_chapter": 130,
+      "end_chapter": 134,
+      "cover_url": null
+    },
+    {
+      "id": "4cd5b387-0243-4ef4-b38d-34cb6105e8bc",
+      "volume_number": 24,
+      "start_chapter": 135,
+      "end_chapter": 140,
+      "cover_url": null
+    },
+    {
+      "id": "387d55f7-af12-4b76-ac9f-57554fff607c",
+      "volume_number": 25,
+      "start_chapter": 141,
+      "end_chapter": 146,
+      "cover_url": null
+    },
+    {
+      "id": "e66f5f1a-1873-40e2-987c-60d82fdf8a52",
+      "volume_number": 26,
+      "start_chapter": 147,
+      "end_chapter": 152,
+      "cover_url": null
+    },
+    {
+      "id": "ea6173ce-249e-4453-86ca-60651c82f84c",
+      "volume_number": 27,
+      "start_chapter": 153,
+      "end_chapter": 157,
+      "cover_url": null
+    },
+    {
+      "id": "9e445e64-ed88-4948-83b2-308da09006cb",
+      "volume_number": 28,
+      "start_chapter": 158,
+      "end_chapter": 163,
+      "cover_url": null
+    },
+    {
+      "id": "b775ddab-a890-402a-96e0-a1bd0888b5a3",
+      "volume_number": 29,
+      "start_chapter": 164,
+      "end_chapter": 169,
+      "cover_url": null
+    },
+    {
+      "id": "1f0c4f1c-7891-46c0-a535-1e2e4261b0ec",
+      "volume_number": 30,
+      "start_chapter": 170,
+      "end_chapter": 175,
+      "cover_url": null
+    },
+    {
+      "id": "908d5eaf-d003-426d-a9c1-d639a59065d8",
+      "volume_number": 31,
+      "start_chapter": 176,
+      "end_chapter": 181,
+      "cover_url": null
+    },
+    {
+      "id": "df98fbfa-4bb4-4205-8b01-c76b55c54106",
+      "volume_number": 32,
+      "start_chapter": 182,
+      "end_chapter": 187,
+      "cover_url": null
+    },
+    {
+      "id": "8b09cdf0-1fb6-4ba1-bc74-dde9ae24f8ad",
+      "volume_number": 33,
+      "start_chapter": 188,
+      "end_chapter": 192,
+      "cover_url": null
+    },
+    {
+      "id": "9d627c1b-93dd-4508-86ea-683f9d27736b",
+      "volume_number": 34,
+      "start_chapter": 193,
+      "end_chapter": 198,
+      "cover_url": null
+    },
+    {
+      "id": "0eda916a-af60-47ca-8ef7-910c95bc4a5c",
+      "volume_number": 35,
+      "start_chapter": 199,
+      "end_chapter": 204,
+      "cover_url": null
+    },
+    {
+      "id": "df563d9d-9f75-4760-9ac2-4737210b4274",
+      "volume_number": 36,
+      "start_chapter": 205,
+      "end_chapter": 210,
+      "cover_url": null
+    },
+    {
+      "id": "f49d7dba-f941-4ad7-a5d5-4fedf3e0e845",
+      "volume_number": 37,
+      "start_chapter": 211,
+      "end_chapter": 216,
+      "cover_url": null
+    },
+    {
+      "id": "042bdee1-1c06-4ed0-acb0-d8acbddd7e80",
+      "volume_number": 38,
+      "start_chapter": 217,
+      "end_chapter": 222,
+      "cover_url": null
+    },
+    {
+      "id": "061b1e91-4c1f-4bd4-bebc-95ef5cf6f5a2",
+      "volume_number": 39,
+      "start_chapter": 223,
+      "end_chapter": 228,
+      "cover_url": null
+    },
+    {
+      "id": "60d7782b-3131-4e80-b724-010b9622c518",
+      "volume_number": 40,
+      "start_chapter": 229,
+      "end_chapter": 234,
+      "cover_url": null
+    },
+    {
+      "id": "e914cb3d-41b8-48fc-866f-7c6add7510e1",
+      "volume_number": 41,
+      "start_chapter": 235,
+      "end_chapter": 240,
+      "cover_url": null
+    },
+    {
+      "id": "af25a5a5-9336-4aa1-8b58-c872c95ce6a7",
+      "volume_number": 42,
+      "start_chapter": 241,
+      "end_chapter": 246,
+      "cover_url": null
+    },
+    {
+      "id": "c6ede7c9-fbd9-40bc-ab20-d15875d4e62a",
+      "volume_number": 43,
+      "start_chapter": 247,
+      "end_chapter": 252,
+      "cover_url": null
+    },
+    {
+      "id": "da2c910f-b9ff-4fa1-889a-543ab47c3797",
+      "volume_number": 44,
+      "start_chapter": 253,
+      "end_chapter": 257,
+      "cover_url": null
+    },
+    {
+      "id": "9a384c9f-baeb-491c-b827-2bd048e17d6d",
+      "volume_number": 45,
+      "start_chapter": 258,
+      "end_chapter": 262,
+      "cover_url": null
+    },
+    {
+      "id": "eec02e06-9711-4e98-b328-a446a605b990",
+      "volume_number": 46,
+      "start_chapter": 263,
+      "end_chapter": 268,
+      "cover_url": null
+    },
+    {
+      "id": "205414fd-44c7-4e4c-b9c0-de204f8c876f",
+      "volume_number": 47,
+      "start_chapter": 269,
+      "end_chapter": 275,
+      "cover_url": null
+    },
+    {
+      "id": "e3dab46d-2a32-4501-9e13-b5d48c54ede1",
+      "volume_number": 48,
+      "start_chapter": 276,
+      "end_chapter": 276,
+      "cover_url": null
+    }
+  ],
+  "tmdb_id": null,
+  "tmdb_media_type": null,
+  "tmdb_poster_path": null
+}

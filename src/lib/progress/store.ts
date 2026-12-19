@@ -68,13 +68,16 @@ const stampMs = (): number => {
   return ms;
 };
 
-const commit = (next: ProgressV2) => {
+const commit = (next: ProgressV2, requireStorage = false) => {
   // 묘비 정리는 병합 안이 아니라 쓰기 직전에만 한다.
-  state = pruneTombstones(next, Date.now());
+  const pruned = pruneTombstones(next, Date.now());
+  // Ordinary edits may stay in memory, but a Hub receipt requires a durable write.
+  if (!writeJson(PROGRESS_KEY, makeDocV2(pruned, new Date())) && requireStorage) return false;
+  state = pruned;
   lastStamp = Math.max(lastStamp, latestAt(state));
-  writeJson(PROGRESS_KEY, makeDocV2(state, new Date()));
   refreshCompleted();
   notify();
+  return true;
 };
 
 onExternalChange(PROGRESS_KEY, () => {
@@ -110,6 +113,12 @@ export const markCompleted = (seriesId: string, ids: string[]): string[] => {
   const { next, changed } = setDone(state, seriesId, ids, true, stampMs());
   if (changed.length > 0) commit(next);
   return changed;
+};
+
+/** Re-persist even an unchanged plan: an earlier local edit may only exist in memory. */
+export const persistProposal = (seriesId: string, ids: string[]): string[] | null => {
+  const { next, changed } = setDone(state, seriesId, ids, true, stampMs());
+  return commit(next, true) ? changed : null;
 };
 
 /** ids를 미완료로 되돌린다(묘비를 남긴다). 실제로 해제된 ID 목록을 반환. */

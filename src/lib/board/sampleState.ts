@@ -31,7 +31,8 @@ export const sampleCatalog: SeriesRecord[] = [
   sampleSeries('sample-d', '가상 요리 일지', 10, '#03acb1', '/sample-poster-d.jpg'),
 ];
 
-const at = (day: number, hour: number) => new Date(Date.UTC(2026, 10, day, hour, 0, 0)).toISOString();
+// Labels use the device calendar. Fix the fixture's local day, not the UTC hour.
+const at = (day: number, hour: number) => new Date(2026, 10, day, hour).toISOString();
 const doneRange = (id: string, from: number, to: number, day: number): ProgressV2[string] =>
   Object.fromEntries(Array.from({ length: to - from + 1 }, (_, i) => [`${id}-e${from + i}`, { done: true, at: at(day, 8 + from + i) }]));
 

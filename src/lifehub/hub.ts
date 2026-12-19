@@ -2,8 +2,7 @@
 // Life Hub 연결·제안 상태를 화면 밖에서 가진다. 앱 시작 시 자동 제안 가져오기와 기기 동기화는
 // 어떤 대화상자를 렌더하지 않아도 여기서 돈다(App 의 useLifeHubBoot). 화면은 구독만 한다.
 import { getCatalog, subscribeCatalog } from '../lib/catalog';
-import { markCompleted } from '../lib/progress';
-import { getProgressV2, subscribe as subscribeProgress } from '../lib/progress/store';
+import { getProgressV2, persistProposal, subscribe as subscribeProgress } from '../lib/progress/store';
 import { createBoardUploader, createMergedGate, readBoardState, type BoardUploader } from './boardUpload';
 import { autoPlan } from './resolve';
 import { syncController } from './syncController';
@@ -55,6 +54,22 @@ const markLost = () => {
   syncController().refresh();
 };
 
+/** Both manual and automatic approvals must leave failed writes in the inbox. */
+export function saveProgressProposal(key: string, seriesId: string, ids: string[]): string[] | null {
+  const added = persistProposal(seriesId, ids);
+  if (added === null) return null;
+  try {
+    rememberReceipt(key, seriesId, browserDeps());
+    return added;
+  } catch {
+    return null;
+  }
+}
+
+export function showSaveFailure(): void {
+  set({ message: '기록 또는 저장 확인을 남기지 못했어요. 기기 저장 공간을 확인하고 다시 시도해 주세요.' });
+}
+
 /** 제안 가져오기(+ 영수증·거절·참조 목록 전송). 기존 LifeHubMenu.runSync 와 같은 동작. */
 export async function runInboxSync(): Promise<void> {
   if (!isConnected(browserDeps())) return;
@@ -65,11 +80,14 @@ export async function runInboxSync(): Promise<void> {
     let result = await sync(deps, seriesRefs(catalogNow));
     // Approved in a Claude card with nothing left to decide: mark it now, then send the receipts right away.
     const marked: string[] = [];
+    let failed = false;
     for (const p of result.proposals) {
       const auto = autoPlan(p, catalogNow, autoApplyEnabled(deps));
       if (!auto) continue;
-      markCompleted(auto.series.id, auto.plan.ids);
-      rememberReceipt(p.key, auto.series.id, deps);
+      if (saveProgressProposal(p.key, auto.series.id, auto.plan.ids) === null) {
+        failed = true;
+        continue;
+      }
       marked.push(auto.series.title);
     }
     if (marked.length) {
@@ -77,7 +95,8 @@ export async function runInboxSync(): Promise<void> {
       set({ message: `Claude에서 승인한 진행 ${marked.length}개를 기록했어요: ${marked.join(', ')}` });
     }
     set({ proposals: result.proposals });
-    if (result.conflicts) set({ message: `${result.conflicts}개 제안은 Life Hub와 상태가 달라요. 진행 기록은 그대로예요.` });
+    if (failed) showSaveFailure();
+    else if (result.conflicts) set({ message: `${result.conflicts}개 제안은 Life Hub와 상태가 달라요. 진행 기록은 그대로예요.` });
   } catch (e) {
     if (e instanceof LifeHubError && e.kind === 'not_connected') markLost();
     set({ message: e instanceof Error ? e.message : '동기화하지 못했어요.' });

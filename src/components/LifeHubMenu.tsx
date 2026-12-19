@@ -4,10 +4,10 @@
 import { useState, useSyncExternalStore } from 'react';
 import { Sparkles, X } from 'lucide-react';
 import { getCatalog, subscribeCatalog, type CatalogEntry } from '../lib/catalog';
-import { getProgress, markCompleted, subscribe } from '../lib/progress';
+import { getProgress, subscribe } from '../lib/progress';
 import { findSeries, planProgress } from '../lifehub/resolve';
-import { browserDeps, rejectLocally, rememberReceipt, type ProgressProposal } from '../lifehub/remote';
-import { proposalHandled } from '../lifehub/hub';
+import { browserDeps, rejectLocally, type ProgressProposal } from '../lifehub/remote';
+import { proposalHandled, saveProgressProposal, showSaveFailure } from '../lifehub/hub';
 import { useHub } from '../hooks/useLifeHub';
 
 const btn =
@@ -68,8 +68,8 @@ function ProposalRow({ proposal, catalog, onDone }: {
           disabled={!series || !plan || plan.ids.length === 0}
           onClick={() => {
             if (!series || !plan) return;
-            const added = markCompleted(series.id, plan.ids);
-            rememberReceipt(proposal.key, series.id, browserDeps());
+            const added = saveProgressProposal(proposal.key, series.id, plan.ids);
+            if (added === null) return showSaveFailure();
             onDone(`${series.title}: ${added.length}개를 완료로 표시했어요.`, true);
           }}
         >

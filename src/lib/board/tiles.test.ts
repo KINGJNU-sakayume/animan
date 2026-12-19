@@ -83,7 +83,7 @@ describe('tiles', () => {
     const catalog = [sampleSeries('x', '가상 하나', 6, '#112233', null)];
     // 1,2,4 를 봤다 → 다음은 3화. 에피소드 순서를 섞어 둬도 챕터 순서를 따른다.
     catalog[0].episodes.reverse();
-    const progress: ProgressV2 = { x: Object.fromEntries(['x-e1', 'x-e2', 'x-e4'].map((id, i) => [id, { done: true, at: `2026-11-05T0${i}:00:00.000Z` }])) };
+    const progress: ProgressV2 = { x: Object.fromEntries(['x-e1', 'x-e2', 'x-e4'].map((id, i) => [id, { done: true, at: new Date(2026, 10, 5, i).toISOString() }])) };
     const next = build(progress, catalog).tiles.find((t) => t.id === 'next')!;
     expect((next.data as { rows: Array<{ value: string }> }).rows[0].value).toBe('3화');
     expect((next.data as { foot: string }).foot).toBe('마지막 시청 11/5');
@@ -157,9 +157,9 @@ describe('text rules', () => {
   });
 
   it('dates are explicit (M/D, with the year only when it differs from now)', () => {
-    const ms = Date.UTC(2026, 10, 5, 12, 0, 0);
+    const ms = new Date(2026, 10, 5, 12).getTime();
     expect(dateLabel(ms, SAMPLE_NOW)).toBe('11/5');
-    expect(dateLabel(Date.UTC(2025, 10, 5, 12, 0, 0), SAMPLE_NOW)).toBe('2025/11/5');
+    expect(dateLabel(new Date(2025, 10, 5, 12).getTime(), SAMPLE_NOW)).toBe('2025/11/5');
     expect(JSON.stringify(build())).not.toMatch(/어제|오늘|그제|일 전/);
   });
 });

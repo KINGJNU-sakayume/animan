@@ -2,13 +2,22 @@
 
 애니메이션 에피소드를 원작 만화 챕터 범위에 매핑해 타임라인으로 보여 주고, 어디까지 봤는지/읽었는지 기록하는 개인용 앱입니다.
 
-- **서버 없음.** 시리즈 데이터는 이 저장소의 JSON으로 번들되고, 진행 기록은 **이 브라우저의 localStorage**에만 저장됩니다.
-- **로그인 없음.** 이 기기 = 소유자입니다. 다른 기기로 옮길 때는 JSON 백업을 내보내고 불러오거나, (선택) Life Hub 기기 동기화를 켭니다.
+- **로컬 기본 저장.** 시리즈 데이터는 이 저장소의 JSON으로 번들되고, 진행 기록은 **이 브라우저의 localStorage**에 저장됩니다.
+- **기본 사용은 로그인 없이 가능합니다.** 이 기기 = 소유자입니다. 다른 기기로 옮길 때는 JSON 백업을 내보내고 불러오거나, (선택) Life Hub 기기 동기화를 켭니다.
 - GitHub Pages로 정적 배포됩니다.
 
 > ⚠️ 공개 저장소입니다. 개인 진행 기록 백업(`animan-backup-*.json`), 토큰·키는 커밋하지 마세요. `.gitignore`가 백업 파일 이름 패턴과 `.env*`를 막아 둡니다.
 
 ---
+
+## 시작 안내 · Quick start
+
+본 에피소드에 해당하는 만화 구간을 찾고 두 진행도를 따로 표시하세요. 기기를 옮길 때는 JSON 백업이나 선택적 동기화를 사용하세요.
+
+Match an episode to its manga chapters and track watching and reading separately. Transfer progress via JSON or optional Life Hub sync.
+
+- 관련 파일 · Explore — [`src/lifehub`](src/lifehub)
+- 로컬 실행 · Run locally — `npm ci && npm run dev`
 
 ## Architecture
 
